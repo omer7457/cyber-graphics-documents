@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cyber Graphics | Online Document Services</title>
+<meta name="description" content="Cyber Graphics - Digital document PDF service enquiries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{--gold:#e9b94f;--gold2:#ffe4a0;--navy:#071426;--white:#f8fafc;--muted:#9baec4;--green:#20c76b;--border:rgba(233,185,79,.2)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:Inter,sans-serif;color:var(--white);background:#050d19;overflow-x:hidden}
+button,input,select{font:inherit}a{text-decoration:none;color:inherit}.container{width:min(1150px,92%);margin:auto}
+header{position:sticky;top:0;z-index:100;background:rgba(5,13,25,.91);backdrop-filter:blur(18px);border-bottom:1px solid var(--border)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-family:Outfit;font-size:25px;font-weight:900;letter-spacing:-1px}.logo span{color:var(--gold)}
+.tagline{font-size:10px;color:var(--muted);letter-spacing:2px}
+.nav-btn{padding:11px 18px;border-radius:30px;color:#071426;background:var(--gold);font-size:12px;font-weight:800}
+.hero{padding:85px 0 65px;text-align:center;background:radial-gradient(ellipse at 50% 20%,#173354 0%,#09182c 45%,#050d19 80%)}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;padding:9px 16px;border:1px solid var(--border);border-radius:30px;color:var(--gold2);background:#ffffff08;font-size:11px;font-weight:700;letter-spacing:1px}
+.hero h1{font-family:Outfit;font-size:clamp(37px,7vw,76px);line-height:1.08;margin:25px auto 15px;max-width:850px}
+.hero h1 span{background:linear-gradient(90deg,#fff1be,#e9b94f,#fff);-webkit-background-clip:text;color:transparent}
+.hero p{color:var(--muted);line-height:1.8;font-size:14px}
+.price{display:inline-block;margin:28px 0;padding:13px 30px;border-radius:15px;border:1px solid var(--gold);background:linear-gradient(130deg,#553a0d,#d99f31,#61420e);box-shadow:0 0 35px #e9b94f28;font-family:Outfit;font-size:30px;font-weight:900;color:white;animation:pulse 2.5s infinite}
+.price small{font-size:12px;display:block;letter-spacing:2px}@keyframes pulse{50%{box-shadow:0 0 45px #e9b94f55}}
+.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.btn{padding:15px 23px;border-radius:10px;font-size:13px;font-weight:800;display:inline-flex;align-items:center;gap:10px;border:0;cursor:pointer;transition:.25s}
+.btn:hover{transform:translateY(-3px)}.btn-gold{background:var(--gold);color:#101827}.btn-green{background:var(--green);color:#fff}
+.section{padding:70px 0}.section-head{text-align:center;margin-bottom:35px}
+.section-head h2{font:800 clamp(27px,4vw,40px) Outfit}.section-head h2 span{color:var(--gold)}
+.section-head p{color:var(--muted);font-size:13px;margin-top:10px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.service{padding:24px;border:1px solid var(--border);border-radius:16px;background:linear-gradient(145deg,#10233c,#091729);transition:.3s;position:relative;overflow:hidden}
+.service:hover{transform:translateY(-5px);border-color:var(--gold)}
+.service i{font-size:25px;color:var(--gold);margin-bottom:18px}.service h3{font-size:16px;margin-bottom:9px}
+.service p{font-size:12px;color:var(--muted);line-height:1.7}.service .arrow{position:absolute;right:20px;bottom:20px;color:var(--gold)}
+.form-section{background:radial-gradient(ellipse at 50% 0%,#142d4a,#071426 65%);padding:75px 0}
+.form-card{width:min(720px,100%);margin:auto;padding:clamp(20px,5vw,38px);border:1px solid var(--border);background:#0d2036;border-radius:20px;box-shadow:0 20px 70px #0005}
+.form-title{text-align:center;margin-bottom:30px}.form-title h2{font:800 30px Outfit}.form-title h2 span{color:var(--gold)}
+.form-title p{color:var(--muted);font-size:12px;margin-top:8px}.field{margin-bottom:19px}
+label{display:block;font-size:12px;font-weight:700;margin-bottom:9px}
+input,select{width:100%;height:49px;padding:0 14px;background:#071426;color:white;border:1px solid #29405c;border-radius:9px;outline:none;transition:.2s}
+input:focus,select:focus{border-color:var(--gold);box-shadow:0 0 0 3px #e9b94f18}select option{background:#071426}::placeholder{color:#71849b}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.dynamic{padding:17px;margin:18px 0;border:1px dashed #bd974d66;border-radius:12px;background:#e9b94f08}
+.dynamic-title{font-size:12px;color:var(--gold);font-weight:800;margin-bottom:15px}.hidden{display:none!important}
+.notice{font-size:11px;color:var(--muted);line-height:1.7;padding:13px;border-radius:9px;background:#ffffff06;margin:15px 0}
+.submit{width:100%;justify-content:center;padding:17px;background:var(--green);color:white;font-size:14px;border-radius:10px}
+.submit:hover{background:#18ae5b}.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:30px}
+.trust-item{text-align:center;padding:20px 10px;border:1px solid var(--border);border-radius:12px;background:#ffffff05}
+.trust-item i{font-size:23px;color:var(--gold);margin-bottom:10px}.trust-item h4{font-size:12px}.trust-item p{font-size:10px;color:var(--muted);margin-top:5px}
+footer{padding:35px 0;text-align:center;background:#030914;border-top:1px solid var(--border)}
+footer h2{font:900 23px Outfit}footer h2 span{color:var(--gold)}footer p{font-size:11px;color:var(--muted);margin-top:10px;line-height:1.8}
+.float-wa{position:fixed;bottom:22px;right:20px;z-index:99;width:55px;height:55px;border-radius:50%;display:grid;place-items:center;background:var(--green);font-size:27px;color:white;box-shadow:0 5px 25px #20c76b55}
+@media(max-width:750px){.services{grid-template-columns:repeat(2,1fr)}.hero{padding:65px 0 45px}}
+@media(max-width:480px){.services{grid-template-columns:1fr}.grid-2{grid-template-columns:1fr;gap:0}.trust{grid-template-columns:1fr}.nav{height:67px}.logo{font-size:20px}.nav-btn{padding:10px;font-size:10px}}
+</style>
+</head>
+<body>
+<header><div class="container nav"><div><div class="logo">CYBER <span>GRAPHICS</span></div><div class="tagline">ONE SOLUTION UNDER A ROOF</div></div><a class="nav-btn" href="#booking">ORDER SERVICE <i class="fa-solid fa-arrow-right"></i></a></div></header>
+<section class="hero"><div class="container"><div class="eyebrow"><i class="fa-solid fa-shield-halved"></i> DIGITAL DOCUMENT SERVICES</div><h1>ALL INDIA <span>DOCUMENT PDF</span> SERVICES</h1><p>Professional assistance for your digital document requirements.<br>Fast service • Easy enquiry • WhatsApp support</p><div class="price"><small>SPECIAL SERVICE PRICE</small>₹149 ONLY</div><div class="hero-actions"><a href="#booking" class="btn btn-gold"><i class="fa-solid fa-file-pdf"></i> Select Your Service</a><a href="https://wa.me/918884537740" class="btn btn-green" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a></div></div></section>
+<section class="section"><div class="container"><div class="section-head"><h2>OUR <span>SERVICES</span></h2><p>Select the document service you require.</p></div><div class="services" id="serviceCards"></div></div></section>
+<section class="form-section" id="booking"><div class="container"><div class="form-card"><div class="form-title"><h2>REQUEST A <span>SERVICE</span></h2><p>Enter your details and continue directly on WhatsApp.</p></div>
+<form id="serviceForm">
+<div class="field"><label for="service">SELECT DOCUMENT SERVICE *</label><select id="service" required><option value="">Choose your service</option><optgroup label="Vehicle & Driving Licence"><option>Driving Licence PDF – All India</option><option>Vehicle RC PDF – All India</option><option>All India RC PDF</option><option>All India DL PDF</option><option>Karnataka Driving Licence PDF</option><option>Karnataka Vehicle RC PDF</option></optgroup><optgroup label="Digital Documents"><option>Aadhaar Digitally Signed PDF</option><option>PAN Digitally Signed PDF</option><option>Digital Ration Card PDF</option><option>Other Government Document PDF</option></optgroup></select></div>
+<div class="grid-2"><div class="field"><label for="customer">CUSTOMER NAME *</label><input id="customer" type="text" placeholder="Enter full name" required maxlength="80"></div><div class="field"><label for="mobile">MOBILE NUMBER *</label><input id="mobile" type="tel" inputmode="numeric" placeholder="10-digit mobile number" maxlength="10" required></div></div>
+<div id="dynamicFields" class="dynamic hidden"><div class="dynamic-title"><i class="fa-solid fa-clipboard-list"></i> REQUIRED DOCUMENT DETAILS</div>
+<div id="vehicleField" class="field hidden"><label for="vehicle">VEHICLE REGISTRATION NUMBER *</label><input id="vehicle" placeholder="Example: KA01AB1234" maxlength="15"></div>
+<div id="dlField" class="field hidden"><label for="dl">DRIVING LICENCE NUMBER *</label><input id="dl" placeholder="Enter DL number" maxlength="25"></div>
+<div id="docField" class="field hidden"><label for="document">DOCUMENT DETAILS *</label><input id="document" placeholder="Enter required document reference"></div>
+<div id="otherField" class="field hidden"><label for="other">DESCRIBE YOUR REQUIREMENT (OPTIONAL)</label><input id="other" placeholder="Which document do you need? (Optional)"></div></div>
+<div class="notice"><i class="fa-solid fa-circle-info"></i> Documents are handled subject to applicable official portal access and verification. Complete OTP or other authentication wherever required. Never share your OTP, password or PIN in this enquiry form.</div>
+<button type="submit" class="btn submit"><i class="fa-brands fa-whatsapp"></i> CONTINUE TO WHATSAPP <i class="fa-solid fa-arrow-right"></i></button>
+</form>
+<div class="trust"><div class="trust-item"><i class="fa-solid fa-bolt"></i><h4>Quick Enquiry</h4><p>Easy service request</p></div><div class="trust-item"><i class="fa-solid fa-headset"></i><h4>Support</h4><p>WhatsApp assistance</p></div><div class="trust-item"><i class="fa-solid fa-lock"></i><h4>Privacy</h4><p>Secure enquiry form</p></div></div>
+</div></div></section>
+<footer><div class="container"><h2>CYBER <span>GRAPHICS</span></h2><p>ONE SOLUTION UNDER A ROOF<br>Fast Service | Professional Assistance | Trusted Support</p><p>For other services contact us on WhatsApp.<br>© <span id="year"></span> Cyber Graphics. All Rights Reserved.</p></div></footer>
+<a class="float-wa" href="https://wa.me/918884537740" target="_blank" rel="noopener" aria-label="Contact WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<script>
+const WHATSAPP_NUMBER="918884537740";
+const services=[["fa-id-card","Driving Licence PDF","All India DL PDF service."],["fa-car","Vehicle RC PDF","All India vehicle RC service."],["fa-file-circle-check","All India RC","Vehicle registration PDF assistance."],["fa-address-card","All India DL","Driving licence PDF assistance."],["fa-id-badge","Karnataka DL","Karnataka driving licence PDF."],["fa-car-side","Karnataka RC","Karnataka vehicle RC PDF."],["fa-fingerprint","Aadhaar PDF","Digitally signed Aadhaar PDF, subject to authorized access."],["fa-address-card","PAN Card PDF","Digitally signed PAN PDF assistance."],["fa-file-lines","Ration Card PDF","Digital ration card PDF assistance."],["fa-folder-open","Other Services","Ask us about additional document services."]];
+document.getElementById("serviceCards").innerHTML=services.map(s=>`<article class="service"><i class="fa-solid ${s[0]}"></i><h3>${s[1]}</h3><p>${s[2]}</p><i class="fa-solid fa-arrow-right arrow"></i></article>`).join("");
+const service=document.getElementById("service"),dynamicFields=document.getElementById("dynamicFields");
+const vehicleField=document.getElementById("vehicleField"),dlField=document.getElementById("dlField"),docField=document.getElementById("docField"),otherField=document.getElementById("otherField");
+function setVisible(el,visible){el.classList.toggle("hidden",!visible);const input=el.querySelector("input");if(input){input.required=visible;if(!visible)input.value="";}}
+service.addEventListener("change",()=>{const v=service.value.toLowerCase();const rc=v.includes("rc pdf")||v.includes("all india rc"),dl=v.includes("driving licence")||v.includes("all india dl"),other=v.includes("other government"),doc=!!v&&!rc&&!dl&&!other;setVisible(vehicleField,rc);setVisible(dlField,dl);setVisible(docField,doc);setVisible(otherField,other);dynamicFields.classList.toggle("hidden",!v);});
+document.getElementById("serviceForm").addEventListener("submit",e=>{e.preventDefault();const name=document.getElementById("customer").value.trim(),mobile=document.getElementById("mobile").value.trim(),selected=service.value;if(!selected)return alert("Please select a service.");if(!/^[6-9]\d{9}$/.test(mobile))return alert("Please enter a valid 10-digit Indian mobile number.");let details="";if(!vehicleField.classList.contains("hidden")){const x=document.getElementById("vehicle").value.trim();if(!x)return alert("Please enter your vehicle number.");details="Vehicle Registration Number: "+x;}if(!dlField.classList.contains("hidden")){const x=document.getElementById("dl").value.trim();if(!x)return alert("Please enter your DL number.");details="Driving Licence Number: "+x;}if(!docField.classList.contains("hidden")){const x=document.getElementById("document").value.trim();if(!x)return alert("Please enter the required document details.");details="Document Details: "+x;}if(!otherField.classList.contains("hidden")){const x=document.getElementById("other").value.trim();if(x)details="Other Requirement: "+x;else details="Other Requirement: Not specified";}const message=["Hello Cyber Graphics!","","I want to request a document service.","","Customer Name: "+name,"Mobile Number: "+mobile,"Selected Service: "+selected,details,"","Please share the process, availability and applicable charges.","","Thank you."].filter(Boolean).join("\n");window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message),"_blank","noopener");});
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
